@@ -1,0 +1,8 @@
+1. Which sections are restricted for crawling?
+For all bots (User-agent: *), Wikipedia blocks the behind-the-scenes paths /w/ and /api/ (with a few API exceptions), the /wiki/Special: pages such as search, and a /trap/ path that only a bot ignoring the rules would visit. It also blocks community and admin pages like deletion debates, arbitration, and admin noticeboards, so those discussions don't show up as top search results for people's names. Regular article pages are not blocked.
+
+2. Are there specific rules for certain user agents?
+Yes. Some bots are banned from the entire site with Disallow: /, such as MJ12bot, HTTrack, and wget, because they requested pages too fast, ignored rate limits, or copied whole sites. Wikipedia's own work bots, IsraBot and Orthogaffe, are allowed everywhere. SemrushBot is allowed but must wait 5 seconds between requests (Crawl-delay: 5).
+
+3. Why websites use robots.txt:
+With the growing use of tools that automatically request information from sites, traffic has to be regulated to allow human users to interact with the site's services. Checking robots.txt allows me to create tools that follow the recommended use of the site's services.
