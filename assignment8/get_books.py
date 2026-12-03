@@ -1,4 +1,11 @@
-# Task 3: Write a program to extract this data
+# Task 1: Check robots.txt
+# I checked https://books.toscrape.com/robots.txt and it returns a 404 (Not Found).
+# No robots.txt means the site has no posted scraping restrictions, so scraping it is allowed.
+# By contrast, the Durham County Library site's robots.txt disallows everything
+# ("User-agent: *" / "Disallow: /"), which is why the assignment moved to Books to Scrape.
+
+
+# # Task 3: Write a program to extract this data
 import json
 import pandas as pd
 from selenium import webdriver
