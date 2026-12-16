@@ -1,0 +1,9 @@
+The OWASP page moved.
+
+The PDF wraps the Selenium import across two lines, so ChromeService shows up as "Chrome Service". Copied as two words is a syntax error.
+
+I had typo when trying to install the webdriver-manager
+
+I struggled with the tag-dot-class pattern and choosing price_color over product_price.
+
+Paying special attention when using git add . depending on which folder you run it from to avoid track files that should be tracked.
